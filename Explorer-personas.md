@@ -4,11 +4,13 @@ This page lists a number of personas derived from the Personal Management and De
 <thead>
 <tr>
 <th>Persona</th>
+<th>Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>The socialite</td>
+<td></td>
 </tr>
 </tbody>
 </table>
