@@ -6,7 +6,7 @@ This page lists a number of traits derived from the Personal Management and Deve
 	<tbody>
 		<tr> 
 			<tr>
-				<td>Main activity</td>
+				<td><strong>Main activity</strong></td>
 				<td align='center' colspan=6>Advise and advocate</td>
 			</tr>
 			<tr>
