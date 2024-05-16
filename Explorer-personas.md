@@ -2,40 +2,7 @@ This page lists a number of personas derived from the Personal Management and De
 
 # The Advocate
 
-| Cell1| Cell2 | Cell3 |
-|------|-------|-------|
-| merge right ||       |
-| merge|       |       |
-| below|^      |^      |
-| merge both  || value1|
-|^            || value2|
-
 <table>
-	<thead>
-		<tr>
-		</tr>
-		<tr>
-			<td>Main outcome(s)</td>
-		</tr>
-		<tr>
-			<td>Target audience</td>
-		</tr>
-		<tr>
-			<td>Does the activity necessarily involve others?</td>
-		</tr>
-		<tr>
-			<td>[PMD] Success criteria</td>
-		</tr>
-		<tr>
-			<td>[PMD] Goal name</td>
-		</tr>
-		<tr>
-			<td>Source</td>
-		</tr>
-		<tr>
-			<td>Country</td>
-		</tr>
-	</thead>
 	<tbody>
 		<tr> 
 			<tr>
@@ -43,19 +10,23 @@ This page lists a number of personas derived from the Personal Management and De
 				<td colspan=6>Advise and advocate</td>
 			</tr>
 			<tr>
+				<td>Main outcome(s)</td>
 				<td colspan=5>Culture change</td>
 				<td>Unclear</td>
 			</tr>
 			<tr>
+				<td>Target audience</td>
 				<td>Accelerator Lab</td>
 				<td colspan=3>UNDP Country Office</td>
 				<td>Local government</td>
 				<td>UNDP Country Office</td>
 			</tr>
 			<tr>
+				<td>Does the activity necessarily involve others?</td>
 				<td colspan=6>Yes</td>
 			</tr>
 			<tr>
+				<td>[PMD] Success criteria</td>
 				<td>Ensure systematic integration of gender lens in all A-Lab initiatives</td>
 				<td>[Implement] At least 1 activity on Accelerator Lab methods […] with office staff.</td>
 				<td>Embed behavior economics in portfolios and project managers' way of thinking</td>
@@ -67,6 +38,7 @@ This page lists a number of personas derived from the Personal Management and De
 				demonstrated by the establishment of at least one 100-day learning cycle, which includes activities such as sensemaking, solution mapping, and ecosystem actors mapping.</td>
 			</tr>
 			<tr>
+				<td>[PMD] Goal name</td>
 				<td>Contribute to positioning research and development capacity for the CO.</td>
 				<td>New methods for scanning and sensemaking (exploration) introduced to the Country Office and its partners.</td>
 				<td>Exploration.</td>
@@ -76,6 +48,7 @@ This page lists a number of personas derived from the Personal Management and De
 				the establishment of a 100-day learning cycle comprising sensemaking, solution mapping, and ecosystem actors mapping</td>
 			</tr>
 			<tr>
+				<td>Source</td>
 				<td><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=265' target='_blank'>Link</a></td>
 				<td><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=217' target='_blank'>Link</a></td>
 				<td><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=215' target='_blank'>Link</a></td>
@@ -83,6 +56,7 @@ This page lists a number of personas derived from the Personal Management and De
 				<td><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=213' target='_blank'>Link</a></td>
 				<td><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=278' target='_blank'>Link</a></td>
 			<tr>
+				<td>Country</td>
 				<td>LAO</td>
 				<td>MEX</td>
 				<td colspan=3>MKD</td>
