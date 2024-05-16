@@ -7,3 +7,28 @@ This page lists a number of traits derived from 21 Personal Management and Devel
 # The Analyst
 
 [Link](The-Analyst)
+
+
+# The Communicator
+
+[Link](The-Communicator)
+
+
+# The Convener
+
+[Link](The-Convener)
+
+
+# The Hustler
+
+[Link](The-Hustler)
+
+
+# The Project manager
+
+[Link](The-Project-Manager)
+
+
+# The Qualitative Researcher
+
+[Link](The-Qualitative-Researcher)
