@@ -6,23 +6,23 @@ This page lists a number of personas derived from the Personal Management and De
 <tbody>
 	<tr> 
 		<tr>
-			<td style="vertical-align: top;" colspan=6>Advocate</td>
+			<td style="vertical-align: top; text-align: center;" colspan=6>Advocate</td>
 		</tr>
 		<tr>
-			<td style="vertical-align: top;" colspan=6>Advise and advocate</td>
+			<td style="vertical-align: top; text-align: center;" colspan=6>Advise and advocate</td>
 		</tr>
 		<tr>
-			<td style="vertical-align: top;" colspan=5>Culture change</td>
+			<td style="vertical-align: top; text-align: center;" colspan=5>Culture change</td>
 			<td style="vertical-align: top;">Unclear</td>
 		</tr>
 		<tr>
 			<td style="vertical-align: top;">Accelerator Lab</td>
-			<td style="vertical-align: top;" colspan=3>UNDP Country Office</td>
+			<td style="vertical-align: top; text-align: center;" colspan=3>UNDP Country Office</td>
 			<td style="vertical-align: top;">Local government</td>
 			<td style="vertical-align: top;">UNDP Country Office</td>
 		</tr>
 		<tr>
-			<td style="vertical-align: top;" colspan=6>Yes</td>
+			<td style="vertical-align: top; text-align: center;" colspan=6>Yes</td>
 		</tr>
 		<tr>
 			<td style="vertical-align: top;">Ensure systematic integration of gender lens in all A-Lab initiatives</td>
@@ -54,7 +54,7 @@ This page lists a number of personas derived from the Personal Management and De
 		<tr>
 			<td style="vertical-align: top;">LAO</td>
 			<td style="vertical-align: top;">MEX</td>
-			<td style="vertical-align: top;" colspan=3>MKD</td>
+			<td style="vertical-align: top; text-align: center;" colspan=3>MKD</td>
 			<td style="vertical-align: top;">ECU</td>
 		</tr>
 	</tr>
