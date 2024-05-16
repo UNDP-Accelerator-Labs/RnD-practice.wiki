@@ -1,16 +1,21 @@
 <table>
 	<tbody>
 		<tr>
+			<td><strong>Main activity</strong></td>
 			<td align='center' colspan=13>Communicate</td>
 			<td align='center'>Establish connections</td>
+			<td align='center'>Participate in events</td>
 		</tr>
 		<tr>
+			<td><strong>Main outcome(s)</strong></td>
 			<td align='center' colspan=2>Presentations</td>
 			<td align='center'>Unclear</td>
 			<td align='center' colspan=10>Written publication</td>
 			<td align='center'>Reinforce network connections</td>
+			<td align='center'>Identification of potential partners</td>
 		</tr>
 		<tr>
+			<td><strong>Target audience</strong></td>
 			<td align='center' colspan=2>External development practioners</td>
 			<td align='center'>General public</td>
 			<td align='center'>Accelerator Lab</td>
@@ -19,16 +24,19 @@
 			<td align='center' colspan=2>Unclear</td>
 			<td align='center' colspan=2>UNDP Country Office</td>
 			<td align='center'>Accelerator Lab</td>
+			<td align='center'>Unclear</td>
 		</tr>
 		<tr>
+			<td><strong>Does the activity necessarily involve others?</strong></td>
 			<td align='center'>No</td>
 			<td align='center'>Yes</td>
 			<td align='center'>No</td>
 			<td align='center'>Yes</td>
 			<td align='center' colspan=9>No</td>
-			<td align='center'>Yes</td>
+			<td align='center' colspan=2>Yes</td>
 		</tr>
 		<tr>
+			<td><strong>[PMD] Success criteria</strong></td>
 			<td valign='top'><small>Promote the work of UNDP at local and international conferences, liaise with colleagues to participate in such activities.</small></td>
 			<td valign='top'><small>Showcase UNDP Syria CO's foresight initiatives at both local and international events (CoP29, Dubai Future Forum 2024).</small></td>
 			<td valign='top'><small>Launch the Premier episode of our future foresight series, "Syria’s Climate Horizon".</small></td>
@@ -42,9 +50,11 @@
 			<td valign='top'><small>Create 3 knowledge products.</small></td>
 			<td valign='top'><small>Create and share exploration reports on global patterns with CO colleagues.</small></td>
 			<td valign='top'><small>Share at least 2 internal knowledge products to the UNDP country Officeuntry office with the focus on: Exploration of new trends, new development insights and innovations, within the ‘Accelerator Lab Monthly Memo’s initiative’.</small></td>
-			<td valign='top'><small>Continuously interact with other explorers and the Accelerator Lab Network</small></td>
+			<td valign='top'><small>Continuously interact with other explorers and the Accelerator Lab Network.</small></td>
+			<td valign='top'><small>Participation in multi-stakeholder meetings on our frontier challenge (workshops, conferences, briefings etc).</small></td>
 		</tr>
 		<tr>
+			<td><strong>[PMD] Goal name</strong></td>
 			<td valign='top'><small>Exploration.</small></td>
 			<td valign='top'><small>Boost the capacity of Syria CO in future foresight and signal scanning while amplifying public engagement on forthcoming challenges and opportunities.</small></td>
 			<td valign='top'><small>Boost the capacity of Syria CO in future foresight and signal scanning while amplifying public engagement on forthcoming challenges and opportunities.</small></td>
@@ -59,8 +69,10 @@
 			<td valign='top'><small>Exploration.</small></td>
 			<td valign='top'><small>Embed systems thinking, portfolio approach and exploration methods to the country office.</small></td>
 			<td valign='top'><small>Contribute to sharing learnings from the Accelerator Lab network to internal and external audiences using different platforms and media outlets.</small></td>
+			<td valign='top'><small>Carry out action research and provide technical advice on horizon scanning, foresight and data analysis.</small></td>
 		</tr>
 		<tr>
+			<td><strong>Source</strong></td>
 			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=215' target='_blank'>Source</a></td>
 			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=326' target='_blank'>Source</a></td>
 			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=326' target='_blank'>Source</a></td>
@@ -75,8 +87,10 @@
 			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=215' target='_blank'>Source</a></td>
 			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=211' target='_blank'>Source</a></td>
 			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=225' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=193' target='_blank'>Source</td>
 		</tr>
 		<tr>
+			<td><strong>Country</strong></td>
 			<td align='center'>MKD</td>
 			<td align='center' colspan=2>SYR</td>
 			<td align='center'>JOR</td>
@@ -89,6 +103,7 @@
 			<td align='center'>JOR</td>
 			<td align='center' colspan=2>MKD</td>
 			<td align='center'>JOR</td>
+			<td align='center'>CMR</td>
 		</tr>
 	</tbody>
 </table>
