@@ -27,12 +27,12 @@ This page lists a number of traits derived from the Personal Management and Deve
 			</tr>
 			<tr>
 				<td><strong>[PMD] Success criteria</strong></td>
-				<td valign='top'>Ensure systematic integration of gender lens in all A-Lab initiatives</td>
-				<td valign='top'>[Implement] At least 1 activity on Accelerator Lab methods […] with office staff.</td>
-				<td valign='top'>Embed behavior economics in portfolios and project managers' way of thinking</td>
-				<td valign='top'>Support country office portfolios in embedding systems thinking and portfolio approach in designing options for urban transformation</td>
-				<td valign='top'>[Ensure that] At least 5 people from the city of Skopje understand the portfolio design and are ready to apply it in their organizations or support similar processes </td>
-				<td valign='top'>The successful integration of quantitative research and participatory methodologies into the country office portfolio will be demonstrated by the establishment of at least one 100-day learning cycle, which includes activities such as sensemaking, solution mapping, and ecosystem actors mapping.</td>
+				<td valign='top'><small>Ensure systematic integration of gender lens in all A-Lab initiatives</small></td>
+				<td valign='top'><small>[Implement] At least 1 activity on Accelerator Lab methods […] with office staff.</small></td>
+				<td valign='top'><small>Embed behavior economics in portfolios and project managers' way of thinking</small></td>
+				<td valign='top'><small>Support country office portfolios in embedding systems thinking and portfolio approach in designing options for urban transformation.</small></td>
+				<td valign='top'><small>[Ensure that] At least 5 people from the city of Skopje understand the portfolio design and are ready to apply it in their organizations or support similar processes.</small></td>
+				<td valign='top'><small>The successful integration of quantitative research and participatory methodologies into the country office portfolio will be demonstrated by the establishment of at least one 100-day learning cycle, which includes activities such as sensemaking, solution mapping, and ecosystem actors mapping.</small></td>
 			</tr>
 			<tr>
 				<td><strong>[PMD] Goal name</strong></td>
