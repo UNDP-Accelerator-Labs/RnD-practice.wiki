@@ -30,22 +30,18 @@ This page lists a number of traits derived from the Personal Management and Deve
 				<td valign='top'>Ensure systematic integration of gender lens in all A-Lab initiatives</td>
 				<td valign='top'>[Implement] At least 1 activity on Accelerator Lab methods […] with office staff.</td>
 				<td valign='top'>Embed behavior economics in portfolios and project managers' way of thinking</td>
-				<td valign='top'>Support country office portfolios in embedding systems thinking and portfolio approach in designing options for urban 
-				transformation</td>
-				<td valign='top'>[Ensure that] At least 5 people from the city of Skopje understand the portfolio design and are ready to apply it in their 
-				organizations or support similar processes </td>
-				<td valign='top'>The successful integration of quantitative research and participatory methodologies into the country office portfolio will be 
-				demonstrated by the establishment of at least one 100-day learning cycle, which includes activities such as sensemaking, solution mapping, and ecosystem actors mapping.</td>
+				<td valign='top'>Support country office portfolios in embedding systems thinking and portfolio approach in designing options for urban transformation</td>
+				<td valign='top'>[Ensure that] At least 5 people from the city of Skopje understand the portfolio design and are ready to apply it in their organizations or support similar processes </td>
+				<td valign='top'>The successful integration of quantitative research and participatory methodologies into the country office portfolio will be demonstrated by the establishment of at least one 100-day learning cycle, which includes activities such as sensemaking, solution mapping, and ecosystem actors mapping.</td>
 			</tr>
 			<tr>
 				<td><strong>[PMD] Goal name</strong></td>
-				<td valign='top'>Contribute to positioning research and development capacity for the CO.</td>
-				<td valign='top'>New methods for scanning and sensemaking (exploration) introduced to the Country Office and its partners.</td>
-				<td valign='top'>Exploration.</td>
-				<td valign='top'>Embed systems thinking, portfolio approach and exploration methods to the country office.</td>
-				<td valign='top'>Implement portfolio approach within the country office.</td>
-				<td valign='top'>Successful integration of quantitative research and participatory methodologies into the country office portfolio, evidenced by 
-				the establishment of a 100-day learning cycle comprising sensemaking, solution mapping, and ecosystem actors mapping</td>
+				<td valign='top'><small>Contribute to positioning research and development capacity for the CO.</small></td>
+				<td valign='top'><small>New methods for scanning and sensemaking (exploration) introduced to the Country Office and its partners.</small></td>
+				<td valign='top'><small>Exploration.</small></td>
+				<td valign='top'><small>Embed systems thinking, portfolio approach and exploration methods to the country office.</small></td>
+				<td valign='top'><small>Implement portfolio approach within the country office.</small></td>
+				<td valign='top'><small>Successful integration of quantitative research and participatory methodologies into the country office portfolio, evidenced by the establishment of a 100-day learning cycle comprising sensemaking, solution mapping, and ecosystem actors mapping</small></td>
 			</tr>
 			<tr>
 				<td><strong>Source</strong></td>
