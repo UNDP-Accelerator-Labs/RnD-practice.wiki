@@ -6,3 +6,4 @@ This page lists a number of traits derived from 21 Personal Management and Devel
 
 # The Analyst
 
+[Link](The-Analyst)
