@@ -4,13 +4,13 @@ This page lists a number of personas derived from the Personal Management and De
 
 <tbody>
 	<tr>
-		<td rowspan=6>Advocate</td>
-		<td rowspan=6>Advise and advocate</td>
-		<td rowspan=5>Culture change</td>
+		<td rowspan=4>Advocate</td>
+		<td rowspan=4>Advise and advocate</td>
+		<td rowspan=3>Culture change</td>
 		<td>Accelerator Lab</td>
 	</tr>
 	<tr>
-		<td rowspan=3>UNDP Country Office</td>
+		<td rowspan=2>UNDP Country Office</td>
 	</tr>
 	<tr>
 		<td>Government</td>
