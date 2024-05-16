@@ -32,9 +32,6 @@ This page lists a number of personas derived from the Personal Management and De
 	<tbody>
 		<tr> 
 			<tr>
-				<td colspan=6>Advocate</td>
-			</tr>
-			<tr>
 				<td colspan=6>Advise and advocate</td>
 			</tr>
 			<tr>
