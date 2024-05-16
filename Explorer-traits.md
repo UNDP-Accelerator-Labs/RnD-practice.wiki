@@ -10,23 +10,23 @@ This page lists a number of traits derived from the Personal Management and Deve
 				<td align='center' colspan=6>Advise and advocate</td>
 			</tr>
 			<tr>
-				<td>Main outcome(s)</td>
+				<td><strong>Main outcome(s)</strong></td>
 				<td align='center' colspan=5>Culture change</td>
 				<td align='center'>Unclear</td>
 			</tr>
 			<tr>
-				<td>Target audience</td>
+				<td><strong>Target audience</strong></td>
 				<td align='center'>Accelerator Lab</td>
 				<td align='center' colspan=3>UNDP Country Office</td>
 				<td align='center'>Local government</td>
 				<td align='center'>UNDP Country Office</td>
 			</tr>
 			<tr>
-				<td>Does the activity necessarily involve others?</td>
+				<td><strong>Does the activity necessarily involve others?</strong></td>
 				<td align='center' colspan=6>Yes</td>
 			</tr>
 			<tr>
-				<td valign='top'>[PMD] Success criteria</td>
+				<td><strong>[PMD] Success criteria</strong></td>
 				<td valign='top'>Ensure systematic integration of gender lens in all A-Lab initiatives</td>
 				<td valign='top'>[Implement] At least 1 activity on Accelerator Lab methods […] with office staff.</td>
 				<td valign='top'>Embed behavior economics in portfolios and project managers' way of thinking</td>
@@ -38,7 +38,7 @@ This page lists a number of traits derived from the Personal Management and Deve
 				demonstrated by the establishment of at least one 100-day learning cycle, which includes activities such as sensemaking, solution mapping, and ecosystem actors mapping.</td>
 			</tr>
 			<tr>
-				<td valign='top'>[PMD] Goal name</td>
+				<td><strong>[PMD] Goal name</strong></td>
 				<td valign='top'>Contribute to positioning research and development capacity for the CO.</td>
 				<td valign='top'>New methods for scanning and sensemaking (exploration) introduced to the Country Office and its partners.</td>
 				<td valign='top'>Exploration.</td>
@@ -48,7 +48,7 @@ This page lists a number of traits derived from the Personal Management and Deve
 				the establishment of a 100-day learning cycle comprising sensemaking, solution mapping, and ecosystem actors mapping</td>
 			</tr>
 			<tr>
-				<td>Source</td>
+				<td><strong>Source</strong></td>
 				<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=265' target='_blank'>Link</a></td>
 				<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=217' target='_blank'>Link</a></td>
 				<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=215' target='_blank'>Link</a></td>
@@ -56,7 +56,7 @@ This page lists a number of traits derived from the Personal Management and Deve
 				<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=213' target='_blank'>Link</a></td>
 				<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=278' target='_blank'>Link</a></td>
 			<tr>
-				<td>Country</td>
+				<td><strong>Country</strong></td>
 				<td align='center'>LAO</td>
 				<td align='center'>MEX</td>
 				<td align='center' colspan=3>MKD</td>
