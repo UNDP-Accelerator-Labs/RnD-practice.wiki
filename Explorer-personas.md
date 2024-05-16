@@ -4,6 +4,7 @@ This page lists a number of personas derived from the Personal Management and De
 
 <tbody>
 <tr>
+<td rowspan=14>Communicator</td>
 <td>https://practice.sdg-innovation-commons.org/en/edit/pad?id=225</td>
 <td>JOR</td>
 <td>Contribute to sharing learnings from the Accelerator Lab network to internal and external audiences using different platforms and media outlets</td>
@@ -12,7 +13,6 @@ This page lists a number of personas derived from the Personal Management and De
 <td>Written publication</td>
 <td>Accelerator Lab</td>
 <td>Yes</td>
-<td rowspan=14>Communicator</td>
 </tr>
 
 <tr>
