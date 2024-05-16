@@ -10,7 +10,7 @@ This page lists a number of personas derived from the Personal Management and De
 		<td>Accelerator Lab</td>
 	</tr>
 	<tr>
-		<td rowspan=2>UNDP Country Office</td>
+		<td>UNDP Country Office</td>
 	</tr>
 	<tr>
 		<td>Government</td>
