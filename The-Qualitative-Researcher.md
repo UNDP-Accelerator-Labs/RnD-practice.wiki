@@ -48,3 +48,9 @@
 		</tr>
 	</tbody>
 </table>
+
+# Qualitative research method
+
+[[/images/2024_younis_research.jpg|The qualitative research process. By Ayah Younis, Head of Exploration, UNDP Jordan.]]
+
+Hi, this is Ayah from Jordan. I am adding this suggestion for the exploration process at the Lab. As we move toward R&D, I find it important to anchor our process into research methods, specifically qualitative research, as it aligns with the Lab's innovation methods. We could customise this process according to UNDP needs. This would make the process clearer for everyone, speak more of the layperson language, and contribute meaningfully to the open science, research, and innovation ecosystem. Ethics is a point that is absent from our discussions. I propose establishing three to five principles to guide our work, such as a portfolio approach or systems thinking, people-centred, etc. When shared across all functions, these principles will help us stay focused and aligned with the Lab's objectives, making everyone feel more involved and committed to our work. The number of loose ends in the Labs is confusing and counterproductive. It creates cognitive overload for the labbers and their external and internal partners. The more straightforward our process and principles are, the better it is to scale them. Regarding the Lab's name, I suggest considering how it translates into the local languages. Its name is difficult to understand in Arabic, so we started introducing ourselves as an Accelerator Lab research and innovation team.
