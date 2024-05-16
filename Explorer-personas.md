@@ -5,7 +5,6 @@ This page lists a number of personas derived from the Personal Management and De
 <table>
 	<thead>
 		<tr>
-			<td>Main activity</td>
 		</tr>
 		<tr>
 			<td>Main outcome(s)</td>
@@ -32,6 +31,7 @@ This page lists a number of personas derived from the Personal Management and De
 	<tbody>
 		<tr> 
 			<tr>
+				<td>**Main activity**</td>
 				<td colspan=6>Advise and advocate</td>
 			</tr>
 			<tr>
