@@ -1,0 +1,75 @@
+<table>
+	<tbody>
+		<tr>
+			<td align='center'>Collaborate and coordinate</td>
+			<td align='center' colspan=2>Create space for innovation</td>
+			<td align='center' colspan=3>Establish connections</td>
+			<td align='center'>Mobilize resources</td>
+			<td align='center' colspan=2>Organize workshop</td>
+		</tr>
+		<tr>
+			<td align='center'>Event session</td>
+			<td align='center' colspan=2>Unclear</td>
+			<td align='center' colspan=4>New partnerships</td>
+			<td align='center'>Funding</td>
+			<td align='center'>Culture change</td>
+			<td align='center'>Strategic planning</td>
+		</tr>
+		<tr>
+			<td align='center'>UNDP Country Office</td>
+			<td align='center' colspan=2>Unclear</td>
+			<td align='center' colspan=7>UNDP Country Office</td>
+		</tr>
+		<tr>
+			<td align='center' colspan=8>Yes</td>
+			<td align='center'>No</td>
+			<td align='center'>Yes</td>
+		</tr>
+		<tr>
+			<td valign='top'><small>Co-Design using sensemaking with the CO the High-level meeting on SkopjeEarthquake60 day 1; Make sure that the agenda for the day is in line with the objectives and targets of the CO.</small></td>
+			<td valign='top'><small>Organization of Acclab Cafe.</small></td>
+			<td valign='top'><small>Setting up a Think Tank and holding regular brainstorming sessions.</small></td>
+			<td valign='top'><small>Run at least one horizon scanning exercise to identify emerging signals contributing to project generation, resulting in enhanced capacity for the Country Office to accelerate its goals and achieve greater impact. Apply at least 2 application of qualitative methodologies to support CO's portfolio and to establish at least two connections with new stakeholders engaged in similar topics within the office's portfolio.</small></td>
+			<td valign='top'><small>Establishment of at least 2 partnerships contributing to one or more projects in the UNDP portfolio.</small></td>
+			<td valign='top'><small>The number of partnerships formed and resources mobilized</small></td>
+			<td valign='top'><small>Number of new partners engaged. Number of partnerships formalized.</small></td>
+			<td valign='top'><small>The number of partnerships formed and resources mobilized.</small></td>
+			<td valign='top'><small>At least one foresight workshop is held with CO members and other stakeholders.</small></td>
+			<td valign='top'><small>Conducting at least 1 strategic planning workshop for the Office based on the UNDP Strategic Plan 2022-2025</small></td>
+		</tr>
+		<tr>
+			<td valign='top'><small>Exploration.</small></td>
+			<td valign='top'><small>Carry out action research and provide technical advice on horizon scanning, foresight and data analysis.</small></td>
+			<td valign='top'><small>Carry out action research and provide technical advice on horizon scanning, foresight and data analysis.</small></td>
+			<td valign='top'><small>Identification of emerging signals contributing to project generation. This initiative aims to enhance the Country Office's ability to accelerate its goals and achieve greater impact. It involves supporting the office's portfolio through the application of qualitative methodologies and fostering connections with new stakeholders engaged in similar topics.</small></td>
+			<td valign='top'><small>Prioritization of actions aimed at enhancing the management of the country program, fostering interagency collaboration, and aligning with programmatic areas, management, and the interests of program partners. Contribution to the Country Office's efforts to expedite its objectives and amplify its impact through the establishment of connections with new stakeholders.</small></td>
+			<td valign='top'><small>Mapping of potential partners and funding options for UNDP and AccLab activities. Sharing and documenting accelerator lab methods in UNDP programming.</small></td>
+			<td valign='top'><small>Exploration and engagement with new partners for UNDP.</small></td>
+			<td valign='top'><small>Mapping of potential partners and funding options for UNDP and AccLab activities. Sharing and documenting accelerator lab methods in UNDP programming.</small></td>
+			<td valign='top'><small>Provide technical guidance on horizon scanning and foresight for CO and other stakeholders.</small></td>
+			<td valign='top'><small>Prioritization of actions aimed at enhancing the management of the country program, fostering interagency collaboration, and aligning with programmatic areas, management, and the interests of program partners. Contribution to the Country Office's efforts to expedite its objectives and amplify its impact through the establishment of connections with new stakeholders.</small></td>
+		</tr>
+		<tr>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=212' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=193' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=193' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=280' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=279' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=247' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=254' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=247' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=286' target='_blank'>Source</a></td>
+			<td align='center'><a href='https://practice.sdg-innovation-commons.org/en/edit/pad?id=279' target='_blank'>Source</a></td>
+		</tr>
+		<tr>
+			<td align='center'>MKD</td>
+			<td align='center' colspan=2>CMR</td>
+			<td align='center' colspan=2>ECU</td>
+			<td align='center'>LSO</td>
+			<td align='center'>MDV</td>
+			<td align='center'>LSO</td>
+			<td align='center'>SLV</td>
+			<td align='center'>ECU</td>
+		</tr>
+	</tbody>
+</table>
