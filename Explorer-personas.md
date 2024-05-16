@@ -2,6 +2,14 @@ This page lists a number of personas derived from the Personal Management and De
 
 # The Advocate
 
+| Cell1| Cell2 | Cell3 |
+|------|-------|-------|
+| merge right ||       |
+| merge|       |       |
+| below|^      |^      |
+| merge both  || value1|
+|^            || value2|
+
 <table>
 	<thead>
 		<tr>
@@ -31,7 +39,7 @@ This page lists a number of personas derived from the Personal Management and De
 	<tbody>
 		<tr> 
 			<tr>
-				<td>**Main activity**</td>
+				<td>Main activity</td>
 				<td colspan=6>Advise and advocate</td>
 			</tr>
 			<tr>
