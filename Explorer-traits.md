@@ -1,4 +1,4 @@
-This page lists a number of personas derived from the Personal Management and Development (PMD) goals of XX Heads of Exploration. The purpose of these personas is to unpack the different functions that exploration fulfills within the broader R&D practice of the Accelerator Labs.
+This page lists a number of traits derived from the Personal Management and Development (PMD) goals of XX Heads of Exploration. The purpose of these personas is to unpack the different functions that exploration fulfills within the broader R&D practice of the Accelerator Labs.
 
 # The Advocate
 
