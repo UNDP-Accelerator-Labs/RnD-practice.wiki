@@ -15,3 +15,10 @@ Following the organizational structure of the 2020 Explorers' Summit, the Explor
 - a *partnerships and stakeholders* working group.
 
 The purpose of these three groups is to assemble and structure content that feeds into the main [codification matrix](Home#The-Codification-Matrix).
+
+# Assembling information
+
+The Exploration [Codification Fest](Home) follows one of the main principles of the Accelerator Labs: 
+> go where the information is.
+
+The Heads of Exploration have been documenting elements of their practice for several years. This is captured through [Performance Management and Development goals](https://practice.sdg-innovation-commons.org/en/browse/pads/published?explorationid=&search=&templates=2&status=2&status=3), [Action Plans and Reflections](https://learningplans.sdg-innovation-commons.org/en/home), [Blogs](https://sdg-innovation-commons.org/), and a [Library of Tools](https://practice.sdg-innovation-commons.org/en/browse/pads/published?search=&templates=1&status=2&status=3).
