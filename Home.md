@@ -4,7 +4,7 @@ Now five years in, the UNDP Accelerator Labs Network is initiating a series of r
 
 # Three Codification Fests
 
-The overal codification exercise is broken down into three fests:
+The overal codification exercise is broken down into three fests, one for each function of [R&D](Research-and-development) for Sustainable Development:
 - an [Exploration fest](Exploration-fest)
 - a Solutions Mapping fest
 - an Experimentation fest
@@ -26,7 +26,7 @@ All three Codification Fest aim to into two main products:
 - a R&D for sustainable development *starters guide*, and
 - a R&D and development for sustainable development *practice archive*.
 
-These two products will primarily target external audiences. However, they should help build legitimacy and embed the practice of R&D within UNDP.
+These two products will primarily target external audiences. However, they should help build legitimacy and embed the practice of [R&D](Research-and-development) within UNDP.
 
 # Associated repositories
 

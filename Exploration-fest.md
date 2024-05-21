@@ -14,4 +14,4 @@ Following the organizational structure of the 2020 Explorers' Summit, the Explor
 - a *soft skills, mindsets, and reflections* working group, and
 - a *partnerships and stakeholders* working group.
 
-The purpose of these three groups is to provide and structure content that feeds into the main codification matrix.
+The purpose of these three groups is to provide and structure content that feeds into the main [codification matrix](Home#The-Codification-Matrix).
