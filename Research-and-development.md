@@ -1,3 +1,5 @@
+# Three core activities
+
 The Accelerator Labs R&D model for Sustainable Development is centered around three main activities:
 - sense and explore, 
 - develop and test, and 
