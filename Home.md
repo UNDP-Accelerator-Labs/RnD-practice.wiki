@@ -1,6 +1,13 @@
-# R&D Codification Fests
+# Codifying R&D
 
 Now five years in, the UNDP Accelerator Labs Network is initiating a series of reflective exercises (referred to as “Codification Fests”) that aim to codify and cohere the different business functions that the Labs have brought to UNDP, and more generally to development practice. The 270 Heads of Exploration, Solutions Mapping, and Experimentation in the Network routinely develop and use a wide range of tools and methodologies; they harness new and diverse ideas; and they create rich stories with unique learnings that push forward the practice of sustainable development. They also constitute a global community of practice. The Codification Fests further aim to elevate these functions as core components of [Research and Development (R&D)](Research-and-development) for Sustainable Development.
+
+# Three Codification Fests
+
+The overal codification exercise is broken down into three fests:
+- an [Exploration fest](Exploration-fest)
+- a Solutions Mapping fest
+- an Experimentation fest
 
 # Expected Outputs
 

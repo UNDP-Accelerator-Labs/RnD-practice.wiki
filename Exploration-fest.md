@@ -1,5 +1,3 @@
-# About the Fest
-
 The Exploration Codification Fest is part of a broad, [year-long initiative](Codification-fest-rationale) that aims to codify the [Research and Development (R&D)](Reasearch-and-development) practices of the Accelerator Labs Network. It aims to position exploration as a function of R&D for Sustainable Development practice. Building on the accumulated experience of Heads of Exploration in the Accelerator Labs Network, the fest will be a dual opportunity to reflect on the evolution of the practice of exploration, and to project how it will contribute to the Accelerator Labs R&D model. 
 
 While the entire process is qualified as a codification fest, it will take place in three consecutive stages: 
