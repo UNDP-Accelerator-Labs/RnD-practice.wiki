@@ -1,15 +1,21 @@
 # Characterizing Exploration
 
-            Data
-              .
-            .   .
-          .       .
-        . . . . . . .
-     Futures     Partnerships
+                Data
+                  .
+                .   .
+              .       .
+            . . . . . . .
+     Futures             Partnerships
     thinking
 
 
-Exploration is a triangulation of Data, Futures thinking, and Partnerships.
+Exploration can be loosely described as a triangulation of Data, Futures thinking, and Partnerships.
+
+*Data* implies...
+
+*Futures thinking* implies...
+
+*Partnerships* implies...
 
 # Explorer Traits
 
