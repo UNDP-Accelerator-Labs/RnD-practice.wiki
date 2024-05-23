@@ -1,5 +1,13 @@
 # Characterizing Exploration
 
+         Data
+          /\
+         /  \
+        /    \
+       /______\
+Futures     Partnerships
+
+
 Exploration is a triangulation of Data, Futures thinking, and Partnerships.
 
 # Explorer Traits
