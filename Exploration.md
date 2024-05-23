@@ -1,9 +1,10 @@
 # Characterizing Exploration
 
            Data
-            /\
-           /  \
-          /____\
+             .
+            . .
+           .   .
+          . . . . 
     Futures     Partnerships
     thinking
 
