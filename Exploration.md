@@ -1,11 +1,11 @@
 # Characterizing Exploration
 
-         Data
-          /\
-         /  \
-        /    \
-       /______\
-Futures     Partnerships
+           Data
+            /\
+           /  \
+          /____\
+    Futures     Partnerships
+    thinking
 
 
 Exploration is a triangulation of Data, Futures thinking, and Partnerships.
