@@ -1,11 +1,11 @@
 # Characterizing Exploration
 
-           Data
-             .
-            . .
-           .   .
-          . . . . 
-    Futures     Partnerships
+            Data
+              .
+            .   .
+          .       .
+        . . . . . . .
+     Futures     Partnerships
     thinking
 
 
