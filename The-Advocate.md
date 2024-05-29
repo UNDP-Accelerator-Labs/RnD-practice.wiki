@@ -1,3 +1,9 @@
+# Stories: A day in the life
+| Description | My day starts with holding signal mapping sessions with the gender team.  It starts with understanding what the appetite is within UNDP and evaluating whether there is interest with external stakeholders. These include UN System stakeholders as well as migration agencies. It feels exhilirating to try something new, but also very trying - when senior HM officials question you in front of your peers and other sernior staff, it's intimidating. |
+| What success looks like | Success for me would look like the gender specialists sending me signals after the workshop and proactively asking if they can fill out signals on the Future Trends and Signals System (FTSS).
+| Is this related to new or old development priorities | This isn't a development challenge, per se, more of a methodology.  But the problem that arises is old - gender discrimination. |
+
+# Performance Management and Development (PMD) goals analysis
 <table>
 	<tbody>
 		<tr> 

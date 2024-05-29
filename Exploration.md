@@ -1,6 +1,6 @@
 # Characterizing Exploration
 
-                Data
+				 Data
                   .
                 .   .
               .       .
