@@ -2,8 +2,7 @@
 
 | Description | What success looks like | Is this related to new or old development priorities | Country |
 | ----------- | ----------------------- | ---------------------------------------------------- | ------- |
-
-
+|sitting with data and insights from external sources and CO programme colleagues - and sussing out where 'this' is heading. How should we be responding to this programmatically? | getting buy-in on futures work; getting buy-in on responses; testing programmatic responses | these would be new problems | NGA |
 
 # Performance Management and Development (PMD) goals analysis
 <table>

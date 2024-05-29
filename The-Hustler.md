@@ -2,6 +2,8 @@
 
 | Description | What success looks like | Is this related to new or old development priorities | Country |
 | ----------- | ----------------------- | ---------------------------------------------------- | ------- |
+| I reach out to project managers or even staff to see who is working on what. Then talk and talk :) to convince them | Scoring extra resources from management, project managers or portfolio managers to carry out events or functions. Indirect hustle helps sometimes :D | Old problems mainly, but had less success on new problems. | SOM |
+| Jugglying between 2 projects implementation and delivery with 10 + consultants and exploration and the future | Selling something to center or local governments that has never been done before | Future problems 7 - 10 years from now | MKD |
 
 
 # Performance Management and Development (PMD) goals analysis

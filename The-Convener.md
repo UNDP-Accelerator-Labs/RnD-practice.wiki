@@ -2,6 +2,12 @@
 
 | Description | What success looks like | Is this related to new or old development priorities | Country |
 | ----------- | ----------------------- | ---------------------------------------------------- | ------- |
+| Answering messages on various group chats, emails | Having stakeholders at the same table talking and exchanging ideas with one another | Currently working on a new problem | VNM |
+| Effective coordination and facilitation of diverse stakeholders, including government officials, local communities, and international partners. It involves ensuring that these interactions lead to actionable outcomes that align with the UNDP’s CO strategic objectives. | A typical day might start with a strategic planning session, followed by communication with various stakeholders to align on objectives. The afternoon could be filled with problem-solving sessions, where you help resolve conflicts or bottlenecks in project execution. The day might end with a review of the day's outcomes and preparation for the next steps, ensuring all parties have clear tasks and expectations. | As a convener, you might find yourself addressing both persistent (old) problems and emerging (new) challenges. | TZA |
+| talking to university partners, local startups around timbuktoo initiative | engage new stakeholder on board | a new problem | TGO |
+| | | | AGO |
+| | | | LBY |
+
 
 
 # Performance Management and Development (PMD) goals analysis

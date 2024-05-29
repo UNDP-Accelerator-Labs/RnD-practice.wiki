@@ -2,8 +2,9 @@
 
 | Description | What success looks like | Is this related to new or old development priorities | Country |
 | ----------- | ----------------------- | ---------------------------------------------------- | ------- |
-
-
+| Start with thoughts of challenges to focus on conducting research that focuses on exploring and understanding the reasons and motivations behind human behavior. I can feel frustrated or self-doubt when facing challenges to collect or analyze but those feeling can be dealt with seeking support and taking moments to reflect on the work I m doing and getting back after support from colleagues or other resources. I feel upset knowing that my research may not lead to anywhere if there is no buyer from the CO or governement to scale it up for example | When I can transfer the non-numerical data I collected into insights to understand complex behaviors. and when the research inform CO pillars or stakeholder and lead to actionable recommendation adapted by one of them. | My trait is working on challenges that have not been addressed, and can lead | LBY |
+| Designing qualitative data collection tools and methods to conduct studies that would serve as decision making tools for public policy design for government and programming for UNDP/UN agencies. Quite a conventional work by Lab standards | Getting a green light from government is already a success. If the studies are used, sucess is even greater. | Barriers to entrepreneurship, socio-economic measurement tool. | DZA |
+| I have a research question. I look through literature on like Google Scholar on what studies stay about the research question. Spend time online like social media and random blogs looking for what people say about it. Then start drafting a research plan that usually involves some interviewing and using secondary data, like radio shows or social media posts. | Produce a knowledge product that is easy to understand and act on | Both - as long as there is interest | JOR |
 
 # Performance Management and Development (PMD) goals analysis
 <table>
