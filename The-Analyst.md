@@ -1,6 +1,5 @@
 # Stories: A day in the life
 
-
 | Description | What success looks like | Is this related to new or old development priorities | Country |
 | ----------- | ----------------------- | ---------------------------------------------------- | ------- |
 | I start generaly my day by analysing the dynamique of development action about other stakeholders and the undp could draw inspiration from it. As part of partnership mobilize resources team of the CO, All time I have to exhange with many partners for note concept writing, advocacy meeting | | It's a new thematic this year for the CO and treat some new thematic as peacekeeping operation | BFA |

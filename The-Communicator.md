@@ -1,3 +1,14 @@
+# Stories: A day in the life
+
+| Description | What success looks like | Is this related to new or old development priorities | Country |
+| ----------- | ----------------------- | ---------------------------------------------------- | ------- |
+| I start my day by reviewing national and international news, then writing or supporting weekly briefs/articles on news; media coverage at times | The message is well delivered and appreciated by the target ; I recieve encouraging feedbacks and when the Communication team can take over | Generally new problems; this trait is linked to the news, it is situational | CMR |
+| Curating and drafting stories for our upcoming articles, blogs and internal communication toward CO pillars and senior management team | recognition of good practices in the way we handle communication for resource mobilization | both old and new as per CO project dynamics | COD |
+| Sharing articles on local solutions through CO WhatsApp group, or other professional platforms | raise discussions on the topic among colleagues, create link with existing projects | both | TGO |
+| I hate writing blogs. But I have a vision and plan on what could make good stories. So I end up chasing our UNV assistant to write the blogs/pieces of communication that are interesting and provide concrete experiences.
+I also find myself providing random consultation on visual communication. | Someone reaching out to us in appreciation of the comms piece | I probably here prefer to work on new ideas | JOR |
+| | | | AGO |
+
 # Performance Management and Development (PMD) goals analysis
 <table>
 	<tbody>
