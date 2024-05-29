@@ -1,3 +1,20 @@
+# Stories: A day in the life
+
+
+| Description | What success looks like | Is this related to new or old development priorities | Country |
+| ----------- | ----------------------- | ---------------------------------------------------- | ------- |
+| I start generaly my day by analysing the dynamique of development action about other stakeholders and the undp could draw inspiration from it. As part of partnership mobilize resources team of the CO, All time I have to exhange with many partners for note concept writing, advocacy meeting | | It's a new thematic this year for the CO and treat some new thematic as peacekeeping operation | BFA |
+| i start by tracking ecosystem trends and screening country context | connecting the dot for great potential collaboration for the lab | both old and new to stay relevent in the context of Co with many projects with different tenor | COD |
+| identify which type of insight can I find to support programs in the country office | improved project outcomes through suggested analyses | I would say new problem, but they are related in a way or other to the old one | TGO |
+| catching up on news from different data sources, listening on program team initiatives and plugging in new data, partnerships and grassroots perspectives gathering and analysing data on issues finding patterns| making/uncovering new data-backed linkages within learning exercises/cycles | both | NGA |
+| Checking and analyzing new information pertinent to my role as explorer. The information and data are sourced from different channels. Scanning and analyzing trends and signals and connecting the dots. | | | MRT |
+| Data collection in the field | Made birth registration data available at the central level | these are old problems | GMB |
+| Design and implementation of GIS data for collective intelligence for climate action in slum areas of Kampala city to address frequent floods | Use of the data to design a successful intervention on flood control. Minimize the impact of floods on the livelihoods of slum dwellers | | UGA |
+| Switching up and down between being visionary with grand ideas, and analyzing impact data and improving the rigor of data usage in flagship projects and horizon scanning. Some grantees are not equipped with proper training and appreciation of data collection, ethics and use in M&E so need to manage them. | Managed to embed participatory approach in impact measurement and management, reaching consensus on what data really matters, how CO can help in data collection and  more realistic TOC | old problems but M&E is very compliance-centric these days so balancing the excitement of using data for aha! moment and monitoring is a delicate exercise :) | MYS |
+
+ 
+
+
 # Performance Management and Development (PMD) goals analysis
 <table>
 	<tbody>
